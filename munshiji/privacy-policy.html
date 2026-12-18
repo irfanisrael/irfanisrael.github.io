@@ -20,7 +20,7 @@
 <main>
   <h1>Munshi Ji – Privacy Policy</h1>
   <p class="tag">Har tareekh par saath.</p>
-  <small>Last updated: 17 December 2026</small>
+  <small>Last updated: 18 December 2026</small>
 
   <p>Munshi Ji ("the app") is a case diary and fee ledger for advocates, published by Irfan Khan ("we", "us"). This policy explains what information the app handles, where it is stored and how you control it.</p>
   <p><b>In short:</b> you sign in with Google so your diary is safe if you change or lose your phone. Your cases are stored in your private account, which only you can access. Your documents stay on your phone, or in <b>your own</b> Google Drive if you turn on backup. We never sell your data, show ads or use tracking.</p>
@@ -29,65 +29,67 @@
   <p>You sign in with your Google account through Google Firebase Authentication. We receive your name, email address and a user ID from Google. We use them only to sign you in, keep your data in your account and show your name on screen.</p>
 
   <h2>2. Case data you enter</h2>
-  <p>The app stores what you type: client names and phone numbers, case details, hearing dates and diary notes, fees, payments and receipts, personal udhar entries and your profile (name, enrolment number, address). This is saved on your phone and synchronised to your private space in Google Cloud Firestore (servers in Mumbai, India), so it is available on any phone where you sign in. Access is locked by security rules: only your signed-in account can read or change it. Other users cannot see it.</p>
+  <p>The app stores what you type: client names and phone numbers, case details, hearing dates and diary notes, fees, payments and receipts, personal lend and borrow entries and your profile (name, enrolment number, address). This is saved on your phone and synchronised to your private space in Google Cloud Firestore (servers in Mumbai, India), so it is available on any phone where you sign in. Access is locked by security rules: only your signed-in account can read or change it. Other users cannot see it.</p>
 
   <h2>3. Documents and photos</h2>
   <p>Documents and photos you attach to a case are saved in the app's private storage on your phone. If you turn on <b>"Back up to my Google Drive"</b>, copies are uploaded to a folder called "Munshi Ji" in <b>your own Google Drive</b>, using Google's <i>drive.file</i> permission. That permission lets the app see only files it created, never the rest of your Drive. These files are stored in your Google account and we do not receive them. If backup is off, documents exist only on your phone and are lost if the app is uninstalled or the phone is reset.</p>
 
-  <h2>4. Munshi Ji AI</h2>
-<p>When you use Munshi Ji AI (hearing prep, drafts, the IPC ↔ BNS finder or explaining a court order), the app sends only the text needed for that request, such as the case details you chose or the text read from an order photo, to trusted AI providers (OpenAI GPT models, via a secure API) to create the answer. The request passes through our server in Mumbai, India. We do not use your data to train AI models.</p>
-
-<h2>5. Case status lookup</h2>
-<p>When you add a CNR number, it is sent to eCourtsIndia to fetch the case status and next hearing date. Court holiday calendars shown in the app come from official High Court and district court sources.</p>
-
-<h2>6. Subscription</h2>
+  <h2>4. Subscription</h2>
   <p>Paid plans are billed by Google Play. We use RevenueCat to check whether your subscription is active. RevenueCat receives your app user ID and the Google Play purchase record, not your card or bank details, which only Google handles.</p>
 
-  <h2>7. Referrals</h2>
-<p>If you invite someone, we record your referral code and whether the invited account subscribed, so we can give you free Pro months. We do not share your contacts or read your address book.</p>
+  <h2>4a. Munshi Ji AI</h2>
+  <p>When you use Munshi Ji AI (hearing prep, drafts, the IPC to BNS finder or explaining an order you paste), the question you type and, if you choose a case, a short summary of that case (case type, number, court, stage, hearing dates and your notes) are sent to our server and then to an AI model provider to prepare the answer. Before sending, the app replaces the client name, the opposite party name, phone numbers and email addresses with placeholders. Other details you type, such as addresses or witness names, are sent as written, so please leave them out if they are not needed. The answer is prepared by trusted AI providers (OpenAI GPT models, via a secure API). Munshi Ji does not store your questions or answers on its server and does not use them to train any model. We keep only a monthly count of AI usage for your account. AI answers can be wrong: verify every section, citation and fact before use. You can report a wrong or harmful answer with the Report button under it.</p>
 
-<h2>8. What we do not do</h2>
+  <h2>4b. Court data (CNR) and eCourts</h2>
+  <p><b>Fetch from eCourts (Android):</b> the app opens the official eCourts website (services.ecourts.gov.in) inside the app. You type the captcha yourself; the app does not read or solve it. The case details, case history and list of orders that eCourts shows you are saved with that case in your private space, like your other case data. Order PDFs that you save are kept only on your phone, in the app's private storage, and are deleted if you uninstall the app.</p>
+  <p><b>Quick lookup and Auto-check next date (Pro):</b> the CNR number is sent to our server and to eCourtsIndia (our court data provider) to read the public case status. Auto-check runs only for cases where you turn it on, on the evening of the hearing day and, if no new date is out yet, once more the next morning. The result (next date, stage, court, history and orders list) is saved in your private space so the app can show it to you. We keep a monthly count of lookups for your account. Court data comes from public court records and can be late or wrong, so please confirm dates with the court. Court holiday calendars shown in the app come from official High Court and district court sources.</p>
+
+  <h2>4c. Referral and coupon</h2>
+  <p>If you share your referral code or enter someone's code, we store which account referred which, whether the referred account made a payment, and the free months given. This is used only to give the discount and rewards.</p>
+
+  <h2>5. What we do not do</h2>
   <ul>
     <li>No advertising, no analytics or tracking SDKs, no selling or renting of data.</li>
     <li>We do not read your case data except if you ask us for support and give permission, or if required by law.</li>
   </ul>
 
-  <h2>9. Permissions</h2>
+  <h2>6. Permissions</h2>
   <ul>
     <li><b>Camera:</b> only when you choose "Take photo" for a case.</li>
     <li><b>Notifications:</b> for hearing reminders, scheduled on your phone.</li>
     <li><b>Files / photos picker:</b> only the files you choose to attach.</li>
-    <li><b>Internet:</b> to sign in, sync your account, use Munshi Ji AI, fetch case status, back up documents to your Drive and open links you tap (WhatsApp, eCourts).</li>
+    <li><b>Internet:</b> to sign in, sync your account, back up documents to your Drive, use Munshi Ji AI, fetch court data (including the official eCourts website inside the app) and open links you tap (WhatsApp).</li>
   </ul>
 
-  <h2>10. Sharing that you control</h2>
+  <h2>7. Sharing that you control</h2>
   <p>When you send a receipt, reminder, report or backup file, the app opens WhatsApp or your phone's share menu with the content you chose. What you send and to whom is your decision. Those apps handle it under their own policies.</p>
 
-  <h2>11. Service providers</h2>
+  <h2>8. Service providers</h2>
   <ul>
-    <li>Google Firebase (Authentication, Cloud Firestore, Cloud Functions), Google LLC, servers in Mumbai, India</li>
-<li>AI providers: OpenAI GPT models via a secure API (only for Munshi Ji AI requests)</li>
-<li>eCourtsIndia (case status lookups by CNR number)</li>
+    <li>Google Firebase (Authentication, Cloud Firestore), Google LLC</li>
     <li>Google Drive (only your own Drive, only if you turn on backup)</li>
-    <li>Google Play Billing and RevenueCat, Inc. (subscription status)</li>
+    <li>Google Play Billing and RevenueCat, Inc. (subscription status, referral rewards)</li>
+    <li>Google Cloud Functions, Mumbai (our server for AI, court data and referrals), Google LLC</li>
+    <li>Trusted AI providers: OpenAI GPT models, via a secure API (Munshi Ji AI answers; names, phones and emails replaced before sending)</li>
+    <li>eCourtsIndia (public court case status by CNR: quick lookup and auto-check)</li>
   </ul>
 
-  <h2>12. Security</h2>
+  <h2>9. Security</h2>
   <p>Data is encrypted in transit (HTTPS) and at rest on Google's servers. On the phone it is kept in the app's private storage. Please use a screen lock on your phone.</p>
 
-  <h2>13. Retention and deletion</h2>
-  <p>Your data is kept while your account exists. You can delete everything at any time in the app: <b>Profile → Delete my account</b>. This permanently removes your account and all case data from our cloud and from the phone. Files in your own Google Drive stay under your control and you can delete them from Drive. You can also request deletion by email (below) from the email address of your account.</p>
+  <h2>10. Retention and deletion</h2>
+  <p>Your data is kept while your account exists. You can delete everything at any time in the app: <b>Profile → Delete my account</b>. This permanently removes your account, all case data, AI usage counts, court checks, your referral code and records and the subscription status cache from our cloud, and the data and scheduled reminders from the phone. Two small records are kept to prevent misuse: an unreadable fingerprint (hash) of your sign-in email with the date your free trial started, and, if someone referred you, the fact that their code was used (without your name or data). Files in your own Google Drive stay under your control and you can delete them from Drive. You can also request deletion by email (below) from the email address of your account.</p>
 
-  <h2>14. Your rights</h2>
+  <h2>11. Your rights</h2>
   <p>You can access, correct, export (Profile → Backup file) and delete your data, in line with India's Digital Personal Data Protection Act, 2023.</p>
 
-  <h2>15. Children</h2>
+  <h2>12. Children</h2>
   <p>The app is for legal professionals aged 18 and above.</p>
 
-  <h2>16. Changes</h2>
+  <h2>13. Changes</h2>
   <p>We will update this page and the date above if this policy changes.</p>
 
-  <h2>17. Contact</h2>
+  <h2>14. Contact</h2>
   <p>Irfan Khan, Jaipur, Rajasthan, India: <a href="mailto:irfanisrael@gmail.com">irfanisrael@gmail.com</a></p>
 </main>
 </body>
