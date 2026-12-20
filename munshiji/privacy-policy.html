@@ -20,7 +20,7 @@
 <main>
   <h1>Munshi Ji – Privacy Policy</h1>
   <p class="tag">Har tareekh par saath.</p>
-  <small>Last updated: 18 December 2026</small>
+  <small>Last updated: 20 December 2026</small>
 
   <p>Munshi Ji ("the app") is a case diary and fee ledger for advocates, published by Irfan Khan ("we", "us"). This policy explains what information the app handles, where it is stored and how you control it.</p>
   <p><b>In short:</b> you sign in with Google so your diary is safe if you change or lose your phone. Your cases are stored in your private account, which only you can access. Your documents stay on your phone, or in <b>your own</b> Google Drive if you turn on backup. We never sell your data, show ads or use tracking.</p>
@@ -42,21 +42,26 @@
 
   <h2>4b. Court data (CNR) and eCourts</h2>
   <p><b>Fetch from eCourts (Android):</b> the app opens the official eCourts website (services.ecourts.gov.in) inside the app. You type the captcha yourself; the app does not read or solve it. The case details, case history and list of orders that eCourts shows you are saved with that case in your private space, like your other case data. Order PDFs that you save are kept only on your phone, in the app's private storage, and are deleted if you uninstall the app.</p>
+  <p><b>Fetch my cases by bar number (Android):</b> you can also search the official eCourts Case Status page by your own bar number (enrolment number) inside the app. You choose the court and type the captcha yourself; the app does not read or solve it. Only the cases you pick are saved, in your private space, like cases you type yourself. This search does not go through our server or eCourtsIndia.</p>
+  <p><b>Problem reports:</b> when an eCourts step fails (for example, the site does not open in time) or a screen of the app fails to open, the app sends us a short report: the step, how long it waited, the site's own message with any CNR, phone number or email removed, the app version, phone model, Android and WebView version, and the network type. It has no case data. Reports are kept for 30 days and are seen only by the developer, to fix problems.</p>
   <p><b>Quick lookup and Auto-check next date (Pro):</b> the CNR number is sent to our server and to eCourtsIndia (our court data provider) to read the public case status. Auto-check runs only for cases where you turn it on, on the evening of the hearing day and, if no new date is out yet, once more the next morning. The result (next date, stage, court, history and orders list) is saved in your private space so the app can show it to you. We keep a monthly count of lookups for your account. Court data comes from public court records and can be late or wrong, so please confirm dates with the court. Court holiday calendars shown in the app come from official High Court and district court sources.</p>
 
   <h2>4c. Referral and coupon</h2>
-  <p>If you share your referral code or enter someone's code, we store which account referred which, whether the referred account made a payment, and the free months given. This is used only to give the discount and rewards.</p>
+  <p>If you share your referral code or enter someone's code, we store which account referred which, whether the referred account made a payment, and the free months given. This is used only to give the discount and rewards. If you type a coupon code (a Pro offer), our server checks it and keeps on your account which offer it gave and when, and counts how many times the code was used.</p>
+
+  <h2>4d. Notifications</h2>
+  <p>If you allow notifications, Google's Firebase Cloud Messaging gives your phone a notification token, so Munshi Ji can send you hearing reminders and short news about the app. We send these to groups (all users, Pro or Free); we do not store your token on our server. No token is made before you allow notifications. You can turn notifications off in Android settings, and signing out removes the token.</p>
 
   <h2>5. What we do not do</h2>
   <ul>
-    <li>No advertising, no analytics or tracking SDKs, no selling or renting of data.</li>
+    <li>No advertising networks or ad SDKs, no analytics or tracking SDKs, no selling or renting of data. Banners in the app are set by Munshi Ji itself and do not track you.</li>
     <li>We do not read your case data except if you ask us for support and give permission, or if required by law.</li>
   </ul>
 
   <h2>6. Permissions</h2>
   <ul>
     <li><b>Camera:</b> only when you choose "Take photo" for a case.</li>
-    <li><b>Notifications:</b> for hearing reminders, scheduled on your phone.</li>
+    <li><b>Notifications:</b> for hearing reminders scheduled on your phone, and messages from Munshi Ji if you allow them (see 4d).</li>
     <li><b>Files / photos picker:</b> only the files you choose to attach.</li>
     <li><b>Internet:</b> to sign in, sync your account, back up documents to your Drive, use Munshi Ji AI, fetch court data (including the official eCourts website inside the app) and open links you tap (WhatsApp).</li>
   </ul>
@@ -66,7 +71,7 @@
 
   <h2>8. Service providers</h2>
   <ul>
-    <li>Google Firebase (Authentication, Cloud Firestore), Google LLC</li>
+    <li>Google Firebase (Authentication, Cloud Firestore, Cloud Messaging for notifications), Google LLC</li>
     <li>Google Drive (only your own Drive, only if you turn on backup)</li>
     <li>Google Play Billing and RevenueCat, Inc. (subscription status, referral rewards)</li>
     <li>Google Cloud Functions, Mumbai (our server for AI, court data and referrals), Google LLC</li>
